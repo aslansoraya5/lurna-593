@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { AppProvider } from "@livechat/developer-ui-react";
 import { AppConfig } from "@livechat/developer-sdk";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 import config from "livechat.config.json";
 
@@ -24,6 +25,7 @@ export default function RootLayout({
         <AppProvider config={config as unknown as AppConfig}>
           {children}
         </AppProvider>
+        <SpeedInsights />
       </body>
     </html>
   );
